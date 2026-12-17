@@ -1,0 +1,102 @@
+Control Statements
+It is determined the flow of execution of java program.
+Normally java executes from top  to bottom
+Statement 1
+:
+:
+Statement 2
+:
+:
+Statement 3
+
+Real world programs need to make decisions
+If the user enters the correct password -- allow login
+if marks are above 40 --  student passed
+if balance is sufficient -- allow withdrawal
+================
+Decision Making statements:-
+decision making statement are
+if, if-else, else-if, Nested-if.
+================
+if statement:-
+Executes the block of code if condition is true
+Syntax:-
+if(condition){
+statements
+}
+==================
+Imagine  an ATM machine
+if  balance >= withdrawal amount
+allow withdrawal
+
+Java:-
+double balance = 10000;
+double withdrawal =5000;
+===============
+if-else statement:-
+Executes block of code if condition is true 
+Syntax:-
+if(condition){
+statement will execute if condition is true
+}
+else {
+statement will execute if condition is false
+}
+=========================
+else-if ladder:-
+we have multiple conditions
+Ex:-
+90 - 100 --A
+80 - 89 --  B
+70 - 79 -- C
+60 -- 69 -- D
+40 -- 59 -- E
+Below 40 -- F
+========================
+Nested if:-
+if statement inside another if statement is called a nested if
+EX:-
+int age = 24;
+boolean hasLicense = true;
+
+if(age>=18){
+	if(hasLicense){
+	println("Can Drive");
+	}
+}
+===================
+Combining Conditions:-
+instead of nested if we can use logical operators
+int age = 24;
+boolean hasLicense = true;
+
+if(age>=18 && hasLicense){
+	println("Can Drive");
+	}
+============================
+Switch Statement:-
+is an alternate of else if,
+Syntax:-
+switch(expression)
+	case 1: statement;
+	break;
+	
+	case 2: statement;
+	break;
+	
+	default: statement;
+=========================
+Practice Programs:-
+Write a program to verify given number is Even or Odd
+Write a program to verify Largest of 2 numbers
+Write a program to verify login validation
+Write a program to verify Menu driven calculator
+Check whether a number is positive, negative or Zero
+Create a simple electricty bill calculator
+Create a restaurant menu using switch
+Create a program that accepts marks for 5 subjects & displays(Total, Percentage, Grade, Pass/Fail)
+	
+
+
+
+
